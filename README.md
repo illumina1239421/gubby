@@ -1,2 +1,2 @@
 # gubby
-scripts (not mine)
+gubbi
